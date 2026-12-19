@@ -1,9 +1,17 @@
-# Local credentials and database
+# Local credentials and secrets
 .env
 .streamlit/secrets.toml
+
+# Databases and database backups
 *.db
 *.sqlite
 *.sqlite3
+*.db.bak*
+*.sqlite.bak*
+*.sqlite3.bak*
+*.db-journal
+*.db-wal
+*.db-shm
 data/
 
 # Python environments and generated files
@@ -13,7 +21,11 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Local OCR binary and operating-system files
+# Local OCR binaries and operating-system files
 .tools/
 .DS_Store
 Thumbs.db
+
+# Local test and temporary outputs
+*.log
+*.tmp

@@ -61,7 +61,7 @@ def extract_from_text(text: str) -> dict:
     }
     for line in lines:
         for field, label in label_regex.items():
-            m = re.match(rf"^\s*{label}\s*[:\-]\s*(.+)$", line, flags=re.I)
+            m = re.match(rf"^\s*(?:{label})\s*[:\-]\s*(.+)$", line, flags=re.I)
             if m and m.lastindex: values.setdefault(field, m.group(1).strip())
     # Natural phrasing for experience; keep extraction narrow and mark provenance.
     for line in lines:
