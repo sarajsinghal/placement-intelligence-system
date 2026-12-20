@@ -281,6 +281,8 @@ def populate_synthetic_db(db_path: str | Path, *, seed: int = 42) -> dict[str, A
             job = job_records[i]
             ev_type = event_types[i % len(event_types)]
             ev_date = (today + timedelta(days=rng.randint(1, 21))).isoformat()
+            hour = 10 + (i % 5)
+            time_str = f"{hour if hour <= 12 else hour - 12}:00 {'AM' if hour < 12 else 'PM'}"
             con.execute(
                 """
                 INSERT INTO recruitment_events(title, event_type, event_date, event_time, job_id, company, location_or_link, notes)
@@ -290,7 +292,7 @@ def populate_synthetic_db(db_path: str | Path, *, seed: int = 42) -> dict[str, A
                     f"{job['company']} — {ev_type}",
                     ev_type,
                     ev_date,
-                    f"{10 + (i % 5)}:00 AM",
+                    time_str,
                     job["job_id"],
                     job["company"],
                     "Auditorium / Placement Wing",

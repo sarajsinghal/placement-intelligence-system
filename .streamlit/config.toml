@@ -1,42 +1,25 @@
 [theme]
-font = "sans serif"
-headingFont = "sans serif"
+base = "light"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+primaryColor = "#2463C5"
+backgroundColor = "#F5F7FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#202A3B"
+borderColor = "#E7EBF2"
+linkColor = "#2463C5"
 baseRadius = "medium"
 buttonRadius = "medium"
 showWidgetBorder = true
 showSidebarBorder = true
-paddingTop = "1.25rem"
-paddingBottom = "2rem"
-chartCategoricalColors = ["#2563EB", "#10B981", "#F59E0B", "#7C3AED", "#EF4444", "#06B6D4"]
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+chartCategoricalColors = ["#2463C5", "#279B83", "#4B83DF", "#D97706", "#7C3AED", "#DC2626"]
 
-[theme.light]
-primaryColor = "#2563EB"
-backgroundColor = "#F8FAFC"
-secondaryBackgroundColor = "#FFFFFF"
-textColor = "#0F172A"
-borderColor = "#E2E8F0"
-linkColor = "#2563EB"
-
-[theme.light.sidebar]
+[theme.sidebar]
 backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F1F5F9"
-textColor = "#0F172A"
-primaryColor = "#2563EB"
-borderColor = "#E2E8F0"
-linkColor = "#2563EB"
-
-[theme.dark]
-primaryColor = "#3B82F6"
-backgroundColor = "#0B1120"
-secondaryBackgroundColor = "#111827"
-textColor = "#F8FAFC"
-borderColor = "#1E293B"
-linkColor = "#60A5FA"
-
-[theme.dark.sidebar]
-backgroundColor = "#0F172A"
-secondaryBackgroundColor = "#1E293B"
-textColor = "#F8FAFC"
-primaryColor = "#3B82F6"
-borderColor = "#1E293B"
-linkColor = "#60A5FA"
+secondaryBackgroundColor = "#EDF3FF"
+textColor = "#202A3B"
+primaryColor = "#2463C5"
+borderColor = "#E7EBF2"
+linkColor = "#2463C5"

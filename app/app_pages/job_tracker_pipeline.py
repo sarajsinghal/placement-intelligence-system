@@ -294,7 +294,7 @@ else:
                             "name": "Reached",
                             "type": "bar",
                             "encode": {"x": "stage", "y": "reached_count"},
-                            "itemStyle": {"color": "#2563EB", "borderRadius": [4, 4, 0, 0]},
+                            "itemStyle": {"color": "#2463C5", "borderRadius": [4, 4, 0, 0]},
                         }
                     ],
                 },
